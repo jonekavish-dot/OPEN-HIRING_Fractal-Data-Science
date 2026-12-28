@@ -41,6 +41,8 @@ The following five Python programs were created and tested successfully using Vi
 - **Code Editor:** Visual Studio Code
 - **Operating System:** Windows 11
 - **Execution Environment:** VS Code Integrated Terminal
+- **Version Control:** Git
+- **Remote Repository:** GitHub
 
 ## 6. Work Summary
 
@@ -50,6 +52,8 @@ Developed five Python programs covering basic arithmetic operations, conditional
 
 Executed all five programs in the VS Code integrated terminal and checked their outputs to verify their functionality.
 
+Initialized the local project with Git, created a GitHub repository, and pushed the Day 1 source files, baseline report, and evidence screenshots to the remote `main` branch.
+
 ## 7. Learning Outcomes
 
 - Understood the basic structure and execution of Python programs.
@@ -58,10 +62,7 @@ Executed all five programs in the VS Code integrated terminal and checked their 
 - Improved logical thinking through simple programming exercises.
 - Understood basic string processing and arithmetic calculations.
 - Gained familiarity with organizing Python programs into separate files.
-
-## 8. Challenges Faced
-
-No major errors were encountered during the execution of the five programs. The exercises helped reinforce the fundamentals of Python programming and improve confidence in writing and testing simple programs.
+- Learned the basic Git workflow: initialize, stage, commit, connect a remote repository, and push changes to GitHub.
 
 ## 9. Baseline Assessment
 
@@ -74,6 +75,8 @@ No major errors were encountered during the execution of the five programs. The 
 | Loops | Practised |
 | String manipulation | Practised |
 | Basic problem-solving | Practised |
+| Git basics | Practised |
+| GitHub repository setup and push | Completed |
 | Data analysis | Yet to be explored |
 | Pandas and NumPy | Yet to be explored |
 | Data visualization | Yet to be explored |
@@ -81,7 +84,6 @@ No major errors were encountered during the execution of the five programs. The 
 ## 10. Next Week's Planned Work
 
 - Continue practising Python fundamentals.
-- Verify and configure Git and GitHub.
 - Install and verify Jupyter Notebook.
 - Start learning basic data handling concepts.
 - Explore Python libraries used in data science.
@@ -89,9 +91,4 @@ No major errors were encountered during the execution of the five programs. The 
 
 ## 11. Conclusion
 
-The Week 1, Day 1 activity established a practical baseline in Python programming. All five assigned programs were developed and tested successfully. This activity provided a foundation for progressing towards data handling, analytics, and data science concepts in the upcoming weeks.
-
-**Domain:** AI & Data Intelligence  
-**Organization:** Fractal Analytics  
-**Challenge:** Fractal Data Science / Analytics Challenges  
-**Week 1 – Day 1: Completed**
+The Week 1, Day 1 activity established a practical baseline in Python programming. All five assigned programs were developed and tested successfully. The project was also initialized with Git and pushed to GitHub along with its baseline report and evidence screenshots. This activity provided a foundation for progressing towards data handling, analytics, and data science concepts in the upcoming weeks.

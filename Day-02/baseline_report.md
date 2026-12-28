@@ -97,26 +97,10 @@ No major issues were encountered during notebook execution. The Python virtual e
 
 ## 10. Version Control and GitHub Status
 
-- **Git:** Installed and configured.
-- **GitHub Repository:** Created successfully.
+- **Git:** Installed and configured successfully.
+- **GitHub Repository:** Created and configured successfully.
 - **Remote Branch:** `main`.
-- **Week 1 Day 1:** Source files, baseline report and evidence screenshots pushed to GitHub.
-- **Week 1 Day 2:** Notebook and evidence screenshots prepared for staging, committing and pushing.
-
-## 11. Next Week's Planned Work
-
-- Continue practising Python fundamentals.
-- Learn NumPy for numerical computing.
-- Learn Pandas for data manipulation and analysis.
-- Explore reading and handling datasets.
-- Practise data cleaning and basic exploratory data analysis.
-- Work towards the Week 2 target of preparing a cleaned dataset and README.
-
-## 12. Conclusion
-
-The Week 1, Day 2 activity successfully established a working Jupyter Notebook environment and introduced basic data analysis using Python. A sample student dataset was created and analysed through statistical calculations, grade classification and above-average identification. All exercises were executed successfully, providing a foundation for learning NumPy, Pandas and data manipulation.
-
-**Domain:** AI & Data Intelligence  
-**Organization:** Fractal Analytics  
-**Challenge:** Fractal Data Science / Analytics Challenges  
-**Week 1 – Day 2: Completed**
+- **Week 1 Day 1:** Python source files, baseline report and evidence screenshots successfully committed and pushed to GitHub.
+- **Week 1 Day 2:** Jupyter Notebook, baseline report and four evidence screenshots successfully committed and pushed to GitHub.
+- **Latest Commit:** Complete Week 1 Day 2 Jupyter data analysis exercises.
+- **Repository Status:** Day 1 and Day 2 deliverables uploaded to the remote `main` branch.

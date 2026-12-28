@@ -1,5 +1,6 @@
 # Fractal Analytics - Week 1, Day 3
 # Program 1: Variables and Data Types
+# Note: All values below are sample demonstration data, not verified personal records.
 
 # String variable (text)
 student_name = "Kavish"

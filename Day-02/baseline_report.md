@@ -2,9 +2,10 @@
 
 ## 1. Challenge Details
 
-- **Domain:** AI & Data Intelligence
+- **Domain:** Domain 1 — AI & Data Intelligence
 - **Organization:** Fractal Analytics
 - **Challenge Name:** Fractal Data Science / Analytics Challenges
+- **Challenge ID:** 29
 - **Week:** 1
 - **Day:** 2
 - **Activity:** Jupyter Notebook Setup and Basic Data Analysis
@@ -28,7 +29,7 @@ Successfully created and activated a Python virtual environment and installed Ju
 
 ## 4. Practical Exercises Completed
 
-The following exercises were implemented and executed successfully in Jupyter Notebook.
+The following exercises were implemented and executed successfully in `01_python_data_science_basics.ipynb`.
 
 | S. No. | Exercise | Status |
 |---|---|---|
@@ -40,7 +41,7 @@ The following exercises were implemented and executed successfully in Jupyter No
 
 ## 5. Dataset and Analysis Results
 
-A sample dataset containing five students and their marks was created.
+A **sample demonstration dataset** containing five fictitious student names and marks was created for practice purposes.
 
 | Student | Marks | Grade |
 |---|---:|---|
@@ -102,5 +103,10 @@ No major issues were encountered during notebook execution. The Python virtual e
 - **Remote Branch:** `main`.
 - **Week 1 Day 1:** Python source files, baseline report and evidence screenshots successfully committed and pushed to GitHub.
 - **Week 1 Day 2:** Jupyter Notebook, baseline report and four evidence screenshots successfully committed and pushed to GitHub.
-- **Latest Commit:** Complete Week 1 Day 2 Jupyter data analysis exercises.
+- **Day 2 Initial Commit:** `Complete Week 1 Day 2 Jupyter data analysis exercises` (`62a32a5`).
+- **Repository Hygiene Update:** Added `.gitignore` and removed the tracked Jupyter checkpoint (`ea1ed57`).
 - **Repository Status:** Day 1 and Day 2 deliverables uploaded to the remote `main` branch.
+
+## 11. Conclusion
+
+The Week 1, Day 2 objective was completed successfully. An isolated Python `.venv` with Jupyter Notebook 7.7.0 and IPython Kernel was configured and verified, and all five practical exercises inside `01_python_data_science_basics.ipynb` executed with saved outputs producing the expected statistics, grades, and above-average results.

@@ -44,6 +44,8 @@ The objective of this activity was to practise fundamental Python concepts inclu
 
 All three programs were executed and verified using the project's `.venv` Python 3.14.3 interpreter.
 
+> **Note:** All student names, ages, college/department details, and CGPA values used in Programs 1 and 2 are sample demonstration values created solely to test program behavior and formatting, not verified personal records.
+
 ### Program 1: `01_variables_datatypes.py`
 
 ```text

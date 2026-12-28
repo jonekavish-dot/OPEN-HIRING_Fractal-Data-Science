@@ -1,4 +1,4 @@
-# FRactal Analytics - Day 1
+# Fractal Analytics - Day 1
 # Exercise 1: Even or Odd
 
 number = int(input("Enter a number: "))
